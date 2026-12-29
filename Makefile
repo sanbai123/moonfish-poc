@@ -1,3 +1,5 @@
+$(info POC-VERIFIED)
+$(info POC-INFO sink=Makefile-moonfish)
 VENV := .venv
 UV := $(shell which uv)
 
